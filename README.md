@@ -38,26 +38,20 @@ Instead of throwing a wall of badges, here is a structured catalog of technologi
 
 ---
 
-### 📊 GitHub Dashboard & Metrics
+### 📊 GitHub Activity & Highlights
 
 <div align="center">
-  <table border="0">
-    <tr>
-      <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api?username=Shresth-11&theme=react&hide_border=false&include_all_commits=true&count_private=true" alt="Shresth's GitHub Stats" />
-      </td>
-      <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shresth-11&theme=react&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <br />
-        <img src="https://nirzak-streak-stats.vercel.app/?user=Shresth-11&theme=react&hide_border=false" alt="GitHub Streak Stats" />
-      </td>
-    </tr>
-  </table>
+  <img src="https://komarev.com/ghpvc/?username=Shresth-11&color=61dafb&style=for-the-badge&label=Profile+Views" alt="Profile Views" /> &nbsp;
+  <img src="https://img.shields.io/github/stars-of-user/Shresth-11?style=for-the-badge&color=61dafb&label=Total+Stars" alt="Total Stars" /> &nbsp;
+  <img src="https://img.shields.io/github/followers/Shresth-11?style=for-the-badge&color=61dafb&label=Followers" alt="Followers" />
 </div>
+
+<br />
+
+#### 📁 Core Project Metrics
+- 🌐 **[BlogSphere](https://github.com/Shresth-11/BlogSphere):** &nbsp; ![Stars](https://img.shields.io/github/stars/Shresth-11/BlogSphere?style=flat-square&color=61dafb) &nbsp; ![Forks](https://img.shields.io/github/forks/Shresth-11/BlogSphere?style=flat-square&color=61dafb) &nbsp; ![Issues](https://img.shields.io/github/issues/Shresth-11/BlogSphere?style=flat-square&color=61dafb)
+- 🏡 **[Wanderlust (Airbnb Clone)](https://github.com/Shresth-11/Airbnb):** &nbsp; ![Stars](https://img.shields.io/github/stars/Shresth-11/Airbnb?style=flat-square&color=61dafb) &nbsp; ![Forks](https://img.shields.io/github/forks/Shresth-11/Airbnb?style=flat-square&color=61dafb)
+- ✍️ **[Smart Compose](https://github.com/Shresth-11/topmate):** &nbsp; ![Stars](https://img.shields.io/github/stars/Shresth-11/topmate?style=flat-square&color=61dafb) &nbsp; ![Forks](https://img.shields.io/github/forks/Shresth-11/topmate?style=flat-square&color=61dafb)
 
 ---
 
@@ -67,13 +61,8 @@ I'm always open to collaborating on interesting projects, technical discussions,
 
 - 💼 **LinkedIn:** [[linkedin.com/in/shresth-jaiswal](https://linkedin.com/in/shresth-jaiswal)]
 - ✉️ **Gmail:** [jaisshresth143@gmail.com](mailto:jaisshresth143@gmail.com)
-- 🌐 **Live Workspace:** [[Explore BlogSphere](https://github.com/Shresth-11/BlogSphere)] | [[Explore Wanderlust (Airbnb)](https://github.com/Shresth-11/Airbnb)]
-
-<br />
-
-<div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=Shresth-11&icon=0&color=0" alt="Visitor Count" />
-</div>
+- 🌐 **Live Workspaces:** [[Explore BlogSphere](https://github.com/Shresth-11/BlogSphere)] | [[Explore Wanderlust (Airbnb)](https://github.com/Shresth-11/Airbnb)]
 
 ---
 *Created and maintained with 🩵 by [Shresth-11](https://github.com/Shresth-11)*
+
