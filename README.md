@@ -1,14 +1,14 @@
 # 💫 Hi there, I'm Shresth Jaiswal! 👋
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&size=22&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=450&lines=Full-Stack+Web+Developer;React.js+%2B+Node.js+Expert;Creative+Software+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Outfit&size=22&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=450&lines=Full-Stack+Web+Developer;React.js+%2B+Node.js+Developer;Creative+Software+Engineer" alt="Typing SVG" />
 </div>
 
 ---
 
 ### 👤 About Me
 
-I am a passionate **3rd-year Computer Science Engineering student** at **VIT University, Bhopal**. I specialize in engineering full-stack web applications, real-time architectures, and scalable database designs. I am dedicated to writing self-documenting, modular code and crafting high-performance, polished user interfaces that provide exceptional user experiences.
+I am a passionate **3rd-year Computer Science Engineering student** at **VIT University, Bhopal**. I focus on building full-stack web applications, real-time architectures, and scalable database designs. I am dedicated to writing clean, self-documenting, modular code and crafting high-performance, polished user interfaces that provide exceptional user experiences.
 
 - 🎓 **Education:** B.Tech in Computer Science & Engineering @ **VIT University, Bhopal**
 - 💡 **Interests:** React Ecosystem, Real-time WebSockets, BaaS Integrations, and Machine Learning Systems.
