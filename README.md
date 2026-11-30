@@ -7,9 +7,9 @@
 
 <br/>
 
-<a href="https://thisisshresth.vercel.app"><img src="https://img.shields.io/badge/Portfolio-thisisshresth.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://linkedin.com/in/shresth-jaiswal"><img src="https://img.shields.io/badge/LinkedIn-shresth--jaiswal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:jaisshresth143@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://thisisshresth.vercel.app"><img src="./assets/btn-portfolio.svg" width="290" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/shresth-jaiswal"><img src="./assets/btn-linkedin.svg" width="290" alt="LinkedIn" /></a>
+<a href="mailto:jaisshresth143@gmail.com"><img src="./assets/btn-email.svg" width="290" alt="Email" /></a>
 
 </div>
 
@@ -23,6 +23,13 @@ I'm a **final-year B.Tech CSE student at VIT Bhopal (batch of 2027)** who likes 
 
 <div align="center">
   <img width="90%" src="./assets/terminal.svg" alt="whoami terminal" />
+</div>
+
+### 📞 Watch my AI agent take a call
+
+<div align="center">
+  <a href="https://github.com/Shresth-11/EstateStream-AI"><img width="95%" src="./assets/live-call.svg" alt="EstateStream AI live call demo" /></a>
+  <br/><sub>A replay of how <a href="https://github.com/Shresth-11/EstateStream-AI">EstateStream AI</a> handles an inbound call: streaming STT → GPT-4o tool calls → TTS, then the lead lands in the CRM.</sub>
 </div>
 
 
