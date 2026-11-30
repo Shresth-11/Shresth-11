@@ -1,5 +1,5 @@
 <!-- Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=200&section=header&text=Shresth%20Jaiswal&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20AI%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" />
+<img width="100%" src="./assets/header.svg" alt="Shresth Jaiswal" />
 
 <div align="center">
 
@@ -13,20 +13,21 @@
 
 </div>
 
----
+
+<img width="100%" src="./assets/divider.svg" />
+
 
 ### 👋 About me
 
 I'm a **final-year B.Tech CSE student at VIT Bhopal (batch of 2027)** who likes shipping things that actually run: real-time voice agents, LLM-powered developer tools, and secure full-stack apps with proper auth, tests and deployments.
 
-```yaml
-currently:   building AI agents that do real work (voice, triage, test generation)
-stack:       Java + Spring Boot, Python + FastAPI, React / Next.js, PostgreSQL
-interests:   LLM tool-calling, low-latency voice pipelines, backend systems
-looking_for: full-time SDE / Full-Stack roles (2027 grad)
-```
+<div align="center">
+  <img width="90%" src="./assets/terminal.svg" alt="whoami terminal" />
+</div>
 
----
+
+<img width="100%" src="./assets/divider.svg" />
+
 
 ### 🚀 Featured projects
 
@@ -95,7 +96,9 @@ Real-time **voice AI agent** that qualifies real-estate leads over phone calls. 
 
 </details>
 
----
+
+<img width="100%" src="./assets/divider.svg" />
+
 
 ### 🛠️ Tech I work with
 
@@ -126,7 +129,9 @@ Real-time **voice AI agent** that qualifies real-estate leads over phone calls. 
 
 </div>
 
----
+
+<img width="100%" src="./assets/divider.svg" />
+
 
 ### 📊 GitHub stats
 
@@ -141,7 +146,9 @@ Real-time **voice AI agent** that qualifies real-estate leads over phone calls. 
 
 </div>
 
----
+
+<img width="100%" src="./assets/divider.svg" />
+
 
 <div align="center">
 
