@@ -111,7 +111,9 @@ Real-time **voice AI agent** that qualifies real-estate leads over phone calls. 
 <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite&theme=dark" />
 
 **DevOps & tools**<br/>
-<img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,git,postman,selenium,figma&theme=dark" />
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel,git,postman,selenium,figma&theme=dark" />
+<br/>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
 
 **AI / LLM**<br/>
 <img src="https://img.shields.io/badge/OpenAI-GPT--4o-412991?style=flat-square&logo=openai&logoColor=white" />
