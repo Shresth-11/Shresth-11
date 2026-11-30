@@ -1,68 +1,152 @@
-# 💫 Hi there, I'm Shresth Jaiswal! 👋
+<!-- Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=200&section=header&text=Shresth%20Jaiswal&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20AI%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&size=22&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=450&lines=Full-Stack+Web+Developer;React.js+%2B+Node.js+Developer;Creative+Software+Engineer" alt="Typing SVG" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=I+build+full-stack+products+end+to+end;Voice+AI+agents+%E2%80%A2+LLM+tooling+%E2%80%A2+Spring+Boot+APIs;Final-year+CSE+%40+VIT+Bhopal+(2027);Open+to+SDE+%2F+Full-Stack+roles" alt="Typing intro" />
+
+<br/>
+
+<a href="https://thisisshresth.vercel.app"><img src="https://img.shields.io/badge/Portfolio-thisisshresth.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://linkedin.com/in/shresth-jaiswal"><img src="https://img.shields.io/badge/LinkedIn-shresth--jaiswal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:jaisshresth143@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
 </div>
 
 ---
 
-### 👤 About Me
+### 👋 About me
 
-I am a passionate **3rd-year Computer Science Engineering student** at **VIT University, Bhopal**. I focus on building full-stack web applications, real-time architectures, and scalable database designs. I am dedicated to writing clean, self-documenting, modular code and crafting high-performance, polished user interfaces that provide exceptional user experiences.
+I'm a **final-year B.Tech CSE student at VIT Bhopal (batch of 2027)** who likes shipping things that actually run: real-time voice agents, LLM-powered developer tools, and secure full-stack apps with proper auth, tests and deployments.
 
-- 🎓 **Education:** B.Tech in Computer Science & Engineering @ **VIT University, Bhopal**
-- 💡 **Interests:** React Ecosystem, Real-time WebSockets, BaaS Integrations, and Machine Learning Systems.
-- ⚡ **Fun Fact:** I love parsing complex system trees and refactoring codebases into sleek, modular architectures.
-
----
-
-### 🛠️ Tech Stack & Capabilities
-
-Instead of throwing a wall of badges, here is a structured catalog of technologies I build with:
-
-#### 💻 Languages & Frameworks
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Frontend Web** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![Redux Toolkit](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![EJS](https://img.shields.io/badge/EJS-B4CA65?style=flat-square&logo=html5&logoColor=black) |
-| **Backend & BaaS** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-FD366E?style=flat-square&logo=appwrite&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
-| **Mobile Development** | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
-
-#### ⚙️ DevOps, Tools & Creative Engine
-| Category | Technologies |
-| :--- | :--- |
-| **DevOps & Cloud** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white) |
-| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **Creative Engine** | ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white) ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white) |
-| **Tools & Utilities** | ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white) |
+```yaml
+currently:   building AI agents that do real work (voice, triage, test generation)
+stack:       Java + Spring Boot, Python + FastAPI, React / Next.js, PostgreSQL
+interests:   LLM tool-calling, low-latency voice pipelines, backend systems
+looking_for: full-time SDE / Full-Stack roles (2027 grad)
+```
 
 ---
 
-### 📊 GitHub Activity & Highlights
+### 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏡 [EstateStream AI](https://github.com/Shresth-11/EstateStream-AI)
+Real-time **voice AI agent** that qualifies real-estate leads over phone calls. Streaming STT → GPT-4o function calling → TTS with barge-in, grounded in live inventory and CRM data.
+
+`Python` `FastAPI` `GPT-4o` `Deepgram` `ElevenLabs` `Twilio` `PostgreSQL`
+
+[Live demo](https://real-estate-voice-agent-kbmj.onrender.com/dashboard) · [Code](https://github.com/Shresth-11/EstateStream-AI)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧪 [TestPilot](https://github.com/Shresth-11/TestPilot)
+**AI test automation platform**: upload an OpenAPI spec, get functional, negative, edge and security tests generated by an LLM, run them, and score quality and API coverage.
+
+`Python` `FastAPI` `LLM` `Pytest` `Selenium` `React + TS`
+
+[Code](https://github.com/Shresth-11/TestPilot)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🎫 [TicketFlow](https://github.com/Shresth-11/TicketFlow)
+**AI-assisted IT service desk** with role-aware queues for employees, agents and admins. GPT-4o / Gemini auto-triage priority and category and draft first replies, with a safe fallback.
+
+`Java 17` `Spring Boot 3` `JWT` `React 18` `PostgreSQL`
+
+[Live demo](https://ticket-flow-woad.vercel.app) · [Code](https://github.com/Shresth-11/TicketFlow)
+
+</td>
+<td width="50%" valign="top">
+
+#### ✍️ [Agentic Blog Writer](https://github.com/Shresth-11/Multi-agent-research-assistant)
+**Multi-agent system** (router, researcher, orchestrator, workers) that researches, plans and writes technical blog posts end to end.
+
+`Python` `LangGraph` `Groq · Llama 3.3` `Streamlit`
+
+[Code](https://github.com/Shresth-11/Multi-agent-research-assistant)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More things I've built</b></summary>
+<br/>
+
+| Project | What it is | Stack |
+| :-- | :-- | :-- |
+| [LedgerGuard AI](https://github.com/Shresth-11/AI-Finance-Recovery) | Payment reconciliation and finance-exception detection | Python, AI |
+| [AI Resume Chatbot](https://github.com/Shresth-11/AI-Resume-Chatbot) · [live](https://ai-resume-chatbot-nu.vercel.app) | Recruiters can chat with my resume | FastAPI, Groq |
+| [AssetFlow](https://github.com/Shresth-11/AssetFlow) | Asset & resource management ERP (Odoo hackathon) | Node.js, PostgreSQL |
+| [SmartEMS / WorkPulse](https://github.com/Shresth-11/WorkPulse) · [live](https://ultimatesmartems.netlify.app/) | Employee management platform with JWT auth | Spring Boot, React |
+| [Dayflow](https://github.com/Shresth-11/Dayflow) | HR app: attendance, leave and payroll | Next.js, Supabase |
+| [FitFeast](https://github.com/Shresth-11/Indian_meal_recommendation_system) | Indian meal recommendation system | Python, ML |
+| [BlogSphere](https://github.com/Shresth-11/BlogSphere) · [live](https://blog-sphere-eight-iota.vercel.app/) | Blogging platform | React 19, Redux, Appwrite |
+| [Typemate](https://github.com/Shresth-11/typemate) | Rich text editor with Gmail-style Smart Compose | React, Vite |
+| [WanderLust](https://github.com/Shresth-11/WanderLust) · [live](https://wanderlust-kappa-nine.vercel.app/listings) | Airbnb-style rentals app | Node.js, Express, MongoDB |
+
+</details>
+
+---
+
+### 🛠️ Tech I work with
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shresth-11&color=61dafb&style=for-the-badge&label=Profile+Views" alt="Profile Views" /> &nbsp;
-  <img src="https://img.shields.io/github/stars-of-user/Shresth-11?style=for-the-badge&color=61dafb&label=Total+Stars" alt="Total Stars" /> &nbsp;
-  <img src="https://img.shields.io/github/followers/Shresth-11?style=for-the-badge&color=61dafb&label=Followers" alt="Followers" />
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,cpp&theme=dark" />
+
+**Backend & data**<br/>
+<img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,express,postgres,mysql,mongodb,supabase,firebase&theme=dark" />
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite&theme=dark" />
+
+**DevOps & tools**<br/>
+<img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,git,postman,selenium,figma&theme=dark" />
+
+**AI / LLM**<br/>
+<img src="https://img.shields.io/badge/OpenAI-GPT--4o-412991?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Google-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-agents-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/Groq-Llama%203.3-F55036?style=flat-square" />
+<img src="https://img.shields.io/badge/Deepgram-STT-13EF93?style=flat-square" />
+<img src="https://img.shields.io/badge/ElevenLabs-TTS-000000?style=flat-square" />
+<img src="https://img.shields.io/badge/Twilio-voice-F22F46?style=flat-square&logo=twilio&logoColor=white" />
+
 </div>
 
-<br />
+---
 
-#### 📁 Core Project Metrics
-- 🌐 **[BlogSphere](https://github.com/Shresth-11/BlogSphere):** &nbsp; ![Stars](https://img.shields.io/github/stars/Shresth-11/BlogSphere?style=flat-square&color=61dafb) &nbsp; ![Forks](https://img.shields.io/github/forks/Shresth-11/BlogSphere?style=flat-square&color=61dafb) &nbsp; ![Issues](https://img.shields.io/github/issues/Shresth-11/BlogSphere?style=flat-square&color=61dafb)
-- 🏡 **[Wanderlust (Airbnb Clone)](https://github.com/Shresth-11/Airbnb):** &nbsp; ![Stars](https://img.shields.io/github/stars/Shresth-11/Airbnb?style=flat-square&color=61dafb) &nbsp; ![Forks](https://img.shields.io/github/forks/Shresth-11/Airbnb?style=flat-square&color=61dafb)
-- ✍️ **[Smart Compose](https://github.com/Shresth-11/topmate):** &nbsp; ![Stars](https://img.shields.io/github/stars/Shresth-11/topmate?style=flat-square&color=61dafb) &nbsp; ![Forks](https://img.shields.io/github/forks/Shresth-11/topmate?style=flat-square&color=61dafb)
+### 📊 GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shresth-11&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=c9d1d9&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shresth-11&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&langs_count=8" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Shresth-11&hide_border=true&background=0d1117&ring=22d3ee&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shresth-11&bg_color=0d1117&color=c9d1d9&line=22d3ee&point=ffffff&area=true&hide_border=true" />
+
+</div>
 
 ---
 
-### 🤝 Let's Connect!
+<div align="center">
 
-I'm always open to collaborating on interesting projects, technical discussions, or professional opportunities:
+**Hiring for SDE or full-stack roles?** I'd love to chat. Reach me on [LinkedIn](https://linkedin.com/in/shresth-jaiswal) or at [jaisshresth143@gmail.com](mailto:jaisshresth143@gmail.com).
 
-- 💼 **LinkedIn:** [[linkedin.com/in/shresth-jaiswal](https://linkedin.com/in/shresth-jaiswal)]
-- ✉️ **Gmail:** [jaisshresth143@gmail.com](mailto:jaisshresth143@gmail.com)
-- 🌐 **Live Workspaces:** [[Explore BlogSphere](https://github.com/Shresth-11/BlogSphere)] | [[Explore Wanderlust (Airbnb)](https://github.com/Shresth-11/Airbnb)]
+<img src="https://komarev.com/ghpvc/?username=Shresth-11&color=22d3ee&style=flat-square&label=profile+views" />
 
----
-*Created and maintained with 🩵 by [Shresth-11](https://github.com/Shresth-11)*
+</div>
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e3a8a,100:0f172a&height=110&section=footer" />
